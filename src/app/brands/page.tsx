@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/common/page-header";
+import { ImageMedia } from "@/components/common/image-media";
 import { Reveal } from "@/components/common/reveal";
 import { SectionHeader } from "@/components/common/section-header";
 import { ProductGrid } from "@/components/product/product-grid";
@@ -48,7 +49,7 @@ export default function BrandsPage() {
               }
             >
               <div className="container-shell py-16 md:py-24">
-                <Reveal className="flex flex-col justify-between gap-6 border-b border-white/10 pb-10 sm:flex-row sm:items-end">
+                <Reveal className="flex flex-col justify-between gap-10 border-b border-white/10 pb-10 sm:flex-row sm:items-center">
                   <div>
                     <span className="font-mono text-xs uppercase tracking-[0.2em] text-white/50">
                       Our own brand
@@ -61,6 +62,11 @@ export default function BrandsPage() {
                       {brand.description}
                     </p>
                   </div>
+                  <ImageMedia
+                    image={brand.logo}
+                    className="w-full max-w-[15rem] shrink-0 rounded-xl border border-white/10 md:max-w-[18rem]"
+                    sizes="(min-width: 640px) 18rem, 90vw"
+                  />
                 </Reveal>
 
                 {brandProducts.length > 0 && (

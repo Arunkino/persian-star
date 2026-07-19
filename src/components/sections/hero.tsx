@@ -124,8 +124,8 @@ export function Hero() {
           <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-graphite">
             <motion.div style={{ y: imageY }} className="absolute inset-0">
               <Image
-                src="/images/hero/hero-vipex-1200x1500.webp"
-                alt="VIPEX professional power tool"
+                src="/images/brands/brand-vipex-1254x1254.webp"
+                alt="VIPEX — Built to Perform. Made to Last."
                 fill
                 priority
                 sizes="(min-width: 1024px) 45vw, 90vw"
