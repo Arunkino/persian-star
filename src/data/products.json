@@ -504,6 +504,44 @@
     "sku": "VSF-SHO-S3"
   },
   {
+    "id": "vipex-hss-co-drill-bits",
+    "slug": "vipex-hss-cobalt-drill-bits",
+    "name": "VIPEX HSS-Cobalt Twist Drill Bits",
+    "brandId": "vipex",
+    "categoryId": "accessories",
+    "shortDescription": "HSS-Cobalt twist drill bits for metal, 2 mm to 12 mm, packed 5 pieces per size.",
+    "description": "VIPEX twist drill bits in cobalt-alloyed high-speed steel (HSS-Co). The cobalt helps the cutting edge keep its hardness at the high temperatures reached when drilling hard metals, so the bits suit stainless and alloy steels as well as mild steel. Available in sizes from 2 mm to 12 mm, packed 5 pieces per size.",
+    "images": [
+      { "src": "/images/products/product-vipex-hss-cobalt-drill-bits-1200x1200.webp", "alt": "VIPEX HSS-Cobalt twist drill bits, 5-piece pack", "width": 1200, "height": 1200 },
+      { "src": "/images/products/product-vipex-hss-cobalt-drill-bits-range-1200x1200.webp", "alt": "VIPEX HSS-Cobalt drill bit sizes from 2 mm to 12 mm", "width": 1200, "height": 1200 }
+    ],
+    "keySpecs": [
+      { "label": "Sizes", "value": "2–12", "unit": "mm" },
+      { "label": "Material", "value": "HSS-Cobalt" },
+      { "label": "Pack", "value": "5", "unit": "pcs" }
+    ],
+    "specGroups": [
+      {
+        "title": "Specification",
+        "specs": [
+          { "label": "Type", "value": "Twist drill bit" },
+          { "label": "Material", "value": "HSS-Cobalt (HSS-Co)" },
+          { "label": "Size range", "value": "2–12", "unit": "mm" },
+          { "label": "Pack quantity", "value": "5 per size" },
+          { "label": "Application", "value": "Metal drilling" }
+        ]
+      }
+    ],
+    "features": [
+      "Cobalt-alloyed HSS holds its edge at high drilling temperatures",
+      "Suited to stainless and alloy steels as well as mild steel",
+      "Sizes from 2 mm to 12 mm",
+      "Packed 5 pieces per size"
+    ],
+    "tags": ["drill-bit", "hss-co", "cobalt", "metal"],
+    "sku": "VPX-HSSCO"
+  },
+  {
     "id": "matrix-cutting-disc",
     "slug": "matrix-cutting-disc-set-115",
     "name": "Matrix 115 mm Cutting Disc Set",
