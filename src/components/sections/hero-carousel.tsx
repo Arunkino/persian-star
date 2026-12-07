@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
-import { motion, useReducedMotion, type MotionValue } from "motion/react";
+import { motion, type MotionValue } from "motion/react";
+import { Pause, Play } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { easeMachined } from "@/lib/motion";
 
@@ -13,14 +14,29 @@ export interface HeroSlide {
   alt: string;
 }
 
-const INTERVAL_MS = 5000;
+export const INTERVAL_MS = 5000;
 const SLIDE_S = 1.1;
+
+const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
+const subscribeReducedMotion = (onChange: () => void) => {
+  const query = window.matchMedia(REDUCED_MOTION);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+};
+/** False on the server and during hydration, so server and client markup match. */
+const usePrefersReducedMotion = () =>
+  useSyncExternalStore(
+    subscribeReducedMotion,
+    () => window.matchMedia(REDUCED_MOTION).matches,
+    () => false,
+  );
 
 /**
  * Auto-advancing brand carousel for the hero frame. Slides always travel
- * forward (enter from the right, exit left). Autoplay pauses on hover/focus
- * and is off for reduced-motion users. All slides stay mounted so every image
- * is loaded before its first transition.
+ * forward (enter from the right, exit left). Autoplay pauses while the
+ * carousel is hovered or holds focus, stops with the pause button, and is off
+ * for reduced-motion users. All slides stay mounted so every image is loaded
+ * before its first transition.
  */
 export function HeroCarousel({
   slides,
@@ -34,26 +50,39 @@ export function HeroCarousel({
 }) {
   const [index, setIndex] = useState(0);
   const [prev, setPrev] = useState<number | null>(null);
-  const [paused, setPaused] = useState(false);
-  const reduceMotion = useReducedMotion();
-
-  const go = (next: number) => {
-    if (next === index) return;
-    setPrev(index);
-    setIndex(next);
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const [stopped, setStopped] = useState(false);
+  const reduceMotion = usePrefersReducedMotion();
+  // Picks are ignored until the running slide finishes, so it never jumps.
+  const busy = useRef(false);
+  const holdForSlide = () => {
+    busy.current = true;
+    window.setTimeout(() => (busy.current = false), SLIDE_S * 1000);
   };
+
+  const multiple = slides.length > 1;
+  const autoplay = multiple && !reduceMotion && !stopped && !hovered && !focused;
 
   // Re-armed on every change, so a manual pick gets a full interval too.
   useEffect(() => {
-    if (paused || reduceMotion || slides.length < 2) return;
+    if (!autoplay) return;
     const id = window.setTimeout(() => {
+      holdForSlide();
       setPrev(index);
       setIndex((index + 1) % slides.length);
     }, INTERVAL_MS);
     return () => window.clearTimeout(id);
-  }, [index, paused, reduceMotion, slides.length]);
+  }, [autoplay, index, slides.length]);
 
-  const transition = reduceMotion
+  const go = (next: number) => {
+    if (next === index || busy.current) return;
+    if (!reduceMotion) holdForSlide();
+    setPrev(index);
+    setIndex(next);
+  };
+
+  const slideTransition = reduceMotion
     ? { duration: 0 }
     : { duration: SLIDE_S, ease: easeMachined };
 
@@ -62,16 +91,18 @@ export function HeroCarousel({
       role="region"
       aria-roledescription="carousel"
       aria-label="Our own brands"
-      className="absolute inset-0"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
+      className="absolute inset-0 bg-obsidian"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      onFocus={() => setFocused(true)}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocused(false);
+      }}
     >
       <motion.div
         style={{ y: parallaxY }}
         className="absolute inset-0"
-        aria-live={paused || reduceMotion ? "polite" : "off"}
+        aria-live={autoplay ? "off" : "polite"}
       >
         {slides.map((slide, i) => {
           const active = i === index;
@@ -92,7 +123,8 @@ export function HeroCarousel({
                     ? { x: ["0%", "-100%"] }
                     : { x: "100%" }
               }
-              transition={transition}
+              // Slides not in the current move wait off-stage without sweeping across.
+              transition={active || exiting ? slideTransition : { duration: 0 }}
             >
               <Image
                 src={slide.src}
@@ -108,8 +140,22 @@ export function HeroCarousel({
         })}
       </motion.div>
 
-      {slides.length > 1 && (
-        <div className="absolute inset-x-0 bottom-5 z-10 flex justify-center gap-2">
+      {multiple && (
+        <div className="absolute inset-x-0 bottom-5 z-10 flex items-center justify-center gap-2">
+          {!reduceMotion && (
+            <button
+              type="button"
+              onClick={() => setStopped((s) => !s)}
+              aria-label={stopped ? "Play slideshow" : "Pause slideshow"}
+              className="mr-1 flex size-6 items-center justify-center rounded-full text-white/55 transition-colors hover:text-white"
+            >
+              {stopped ? (
+                <Play className="size-3.5 fill-current" aria-hidden />
+              ) : (
+                <Pause className="size-3.5 fill-current" aria-hidden />
+              )}
+            </button>
+          )}
           {slides.map((slide, i) => (
             <button
               key={slide.src}
