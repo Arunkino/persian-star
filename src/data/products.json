@@ -1,131 +1,139 @@
 [
   {
-    "id": "vipex-ag2200",
-    "slug": "vipex-angle-grinder-ag2200",
-    "name": "VIPEX AG2200 Angle Grinder",
-    "brandId": "vipex",
+    "id": "bosch-gbh-2-26-dre",
+    "slug": "bosch-rotary-hammer-gbh-2-26-dre",
+    "name": "Bosch GBH 2-26 DRE Rotary Hammer",
+    "brandId": "bosch",
     "categoryId": "power-tools",
-    "shortDescription": "2200 W, 180 mm professional angle grinder with anti-vibration handle and restart protection.",
-    "description": "The AG2200 is built for continuous cutting and grinding on site. A 2200 W motor drives 180 mm discs through concrete, steel, and stone, while a slim body and anti-vibration side handle keep control through long shifts. Constant electronics hold speed under load, and a re-start protection circuit prevents surprise starts after a power cut.",
+    "shortDescription": "800 W SDS-plus rotary hammer with 2.7 J impact energy, rotation stop, and impact stop.",
+    "description": "Bosch's SDS-plus workhorse in the 2 kg class. An 800 W motor delivers 2.7 J of impact energy for fast anchor holes in concrete, with an optimum range of 8–16 mm and capacity up to 26 mm. A rotation stop turns it into a light chiselling tool, and an impact stop lets it drill wood and steel cleanly.",
     "images": [
-      { "src": "/images/products/product-vipex-angle-grinder-ag2200-1200x1200.webp", "alt": "VIPEX AG2200 angle grinder", "width": 1200, "height": 1200 },
-      { "src": "/images/products/product-vipex-angle-grinder-ag2200-alt-1200x1200.webp", "alt": "VIPEX AG2200 angle grinder, side view", "width": 1200, "height": 1200 }
-    ],
-    "keySpecs": [
-      { "label": "Power", "value": "2200", "unit": "W" },
-      { "label": "Disc", "value": "180", "unit": "mm" },
-      { "label": "No-load speed", "value": "8500", "unit": "RPM" }
-    ],
-    "specGroups": [
-      {
-        "title": "Performance",
-        "specs": [
-          { "label": "Rated power", "value": "2200", "unit": "W" },
-          { "label": "No-load speed", "value": "8500", "unit": "RPM" },
-          { "label": "Disc diameter", "value": "180", "unit": "mm" },
-          { "label": "Spindle thread", "value": "M14" }
-        ]
-      },
-      {
-        "title": "Handling",
-        "specs": [
-          { "label": "Weight", "value": "5.1", "unit": "kg" },
-          { "label": "Cable length", "value": "4.0", "unit": "m" },
-          { "label": "Vibration", "value": "5.5", "unit": "m/s²" }
-        ]
-      }
-    ],
-    "features": [
-      "Constant-speed electronics maintain RPM under load",
-      "Restart protection after power interruption",
-      "Anti-vibration side handle",
-      "Tool-free guard adjustment"
-    ],
-    "tags": ["corded", "grinding", "cutting", "180mm"],
-    "sku": "VPX-AG-2200",
-    "featured": true
-  },
-  {
-    "id": "vipex-dd18",
-    "slug": "vipex-cordless-drill-driver-dd18",
-    "name": "VIPEX DD18 Cordless Drill Driver",
-    "brandId": "vipex",
-    "categoryId": "power-tools",
-    "shortDescription": "18 V brushless drill driver with 65 Nm torque and a two-speed metal gearbox.",
-    "description": "A brushless 18 V platform that delivers 65 Nm of torque and runs cooler for longer life. The two-speed all-metal gearbox handles everything from fine driving to 13 mm masonry pilots, and a 21-stage clutch protects the work. Sold as a bare tool or with the VIPEX 18 V battery system.",
-    "images": [
-      { "src": "/images/products/product-vipex-cordless-drill-driver-dd18-1200x1200.webp", "alt": "VIPEX DD18 cordless drill driver", "width": 1200, "height": 1200 },
-      { "src": "/images/products/product-vipex-cordless-drill-driver-dd18-alt-1200x1200.webp", "alt": "VIPEX DD18 drill driver with battery", "width": 1200, "height": 1200 }
-    ],
-    "keySpecs": [
-      { "label": "Voltage", "value": "18", "unit": "V" },
-      { "label": "Max torque", "value": "65", "unit": "Nm" },
-      { "label": "Chuck", "value": "13", "unit": "mm" }
-    ],
-    "specGroups": [
-      {
-        "title": "Performance",
-        "specs": [
-          { "label": "Voltage", "value": "18", "unit": "V" },
-          { "label": "Max torque", "value": "65", "unit": "Nm" },
-          { "label": "Speed (low / high)", "value": "0–550 / 0–2000", "unit": "RPM" },
-          { "label": "Clutch settings", "value": "21 + drill" }
-        ]
-      },
-      {
-        "title": "Build",
-        "specs": [
-          { "label": "Motor", "value": "Brushless" },
-          { "label": "Chuck", "value": "13", "unit": "mm" },
-          { "label": "Weight (bare)", "value": "1.3", "unit": "kg" }
-        ]
-      }
-    ],
-    "features": [
-      "Brushless motor for longer runtime and life",
-      "Two-speed all-metal gearbox",
-      "21-stage torque clutch",
-      "LED work light with delay-off"
-    ],
-    "tags": ["cordless", "18v", "brushless", "drilling"],
-    "sku": "VPX-DD-18",
-    "featured": true
-  },
-  {
-    "id": "vipex-rh26",
-    "slug": "vipex-rotary-hammer-rh26",
-    "name": "VIPEX RH26 SDS-Plus Rotary Hammer",
-    "brandId": "vipex",
-    "categoryId": "power-tools",
-    "shortDescription": "800 W SDS-Plus rotary hammer with 2.8 J impact energy and three operating modes.",
-    "description": "A 26 mm SDS-Plus hammer for anchoring, drilling, and light chiselling. 2.8 J of impact energy clears holes fast, and the three-mode selector switches between rotary, hammer-drill, and chisel. A safety clutch protects the operator when the bit binds.",
-    "images": [
-      { "src": "/images/products/product-vipex-rotary-hammer-rh26-1200x1200.webp", "alt": "VIPEX RH26 rotary hammer", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-bosch-rotary-hammer-gbh-2-26-dre-1200x1200.webp", "alt": "Bosch GBH 2-26 DRE rotary hammer", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Power", "value": "800", "unit": "W" },
-      { "label": "Impact energy", "value": "2.8", "unit": "J" },
+      { "label": "Impact energy", "value": "2.7", "unit": "J" },
       { "label": "Max drill (concrete)", "value": "26", "unit": "mm" }
     ],
     "specGroups": [
       {
         "title": "Performance",
         "specs": [
-          { "label": "Rated power", "value": "800", "unit": "W" },
-          { "label": "Impact energy", "value": "2.8", "unit": "J" },
-          { "label": "Impact rate", "value": "4500", "unit": "bpm" },
-          { "label": "Modes", "value": "Rotary / Hammer / Chisel" }
+          { "label": "Rated input power", "value": "800", "unit": "W" },
+          { "label": "Impact energy", "value": "2.7", "unit": "J" },
+          { "label": "Impact rate", "value": "0–4,000", "unit": "bpm" },
+          { "label": "Rated speed", "value": "0–900", "unit": "RPM" }
+        ]
+      },
+      {
+        "title": "Capacity & Build",
+        "specs": [
+          { "label": "Drilling dia. (concrete)", "value": "4–26", "unit": "mm" },
+          { "label": "Optimum range (concrete)", "value": "8–16", "unit": "mm" },
+          { "label": "Tool holder", "value": "SDS-plus" },
+          { "label": "Weight", "value": "2.9", "unit": "kg" }
         ]
       }
     ],
     "features": [
-      "Three operating modes",
-      "SDS-Plus tool-free bit change",
-      "Safety clutch",
-      "Reversible for fastening"
+      "800 W motor with 2.7 J impact energy",
+      "Rotation stop for chiselling",
+      "Impact stop for drilling wood and steel",
+      "Variable speed control"
     ],
     "tags": ["corded", "sds-plus", "drilling", "chiselling"],
-    "sku": "VPX-RH-26"
+    "sku": "BOS-GBH-2-26"
+  },
+  {
+    "id": "makita-ddf489",
+    "slug": "makita-drill-driver-ddf489",
+    "name": "Makita DDF489 18V Brushless Drill Driver",
+    "brandId": "makita",
+    "categoryId": "power-tools",
+    "shortDescription": "18 V LXT brushless drill driver with 73 Nm torque and a two-speed all-metal gearbox.",
+    "description": "A compact brushless drill driver on Makita's 18 V LXT battery platform. 73 Nm of torque handles large fasteners and spade bits, and the two-speed all-metal gearbox switches between 0–550 and 0–1,800 RPM. XPT construction protects against dust and moisture on site, and a twin LED job light keeps the work lit.",
+    "images": [
+      { "src": "/images/products/product-makita-drill-driver-ddf489-1200x1200.webp", "alt": "Makita DDF489 18V brushless drill driver", "width": 1200, "height": 1200 }
+    ],
+    "keySpecs": [
+      { "label": "Voltage", "value": "18", "unit": "V" },
+      { "label": "Max torque", "value": "73", "unit": "Nm" },
+      { "label": "Speed", "value": "0–1,800", "unit": "RPM" }
+    ],
+    "specGroups": [
+      {
+        "title": "Performance",
+        "specs": [
+          { "label": "Voltage", "value": "18", "unit": "V" },
+          { "label": "Max fastening torque", "value": "73", "unit": "Nm" },
+          { "label": "Speed (low / high)", "value": "0–550 / 0–1,800", "unit": "RPM" },
+          { "label": "Motor", "value": "Brushless" }
+        ]
+      },
+      {
+        "title": "Capacity & Build",
+        "specs": [
+          { "label": "Drilling (steel)", "value": "13", "unit": "mm" },
+          { "label": "Drilling (wood)", "value": "38", "unit": "mm" },
+          { "label": "Weight (bare tool)", "value": "1.5", "unit": "kg" }
+        ]
+      }
+    ],
+    "features": [
+      "Brushless motor on the 18 V LXT platform",
+      "Two-speed all-metal gearbox",
+      "XPT dust and moisture protection",
+      "Twin LED job light with pre-glow and after-glow"
+    ],
+    "tags": ["cordless", "18v", "brushless", "drilling"],
+    "sku": "MAK-DDF-489",
+    "featured": true
+  },
+  {
+    "id": "makita-hp1630",
+    "slug": "makita-hammer-drill-hp1630",
+    "name": "Makita HP1630 Hammer Drill",
+    "brandId": "makita",
+    "categoryId": "power-tools",
+    "shortDescription": "710 W hammer drill with 0–3,200 RPM, 48,000 ipm, and 16 mm concrete capacity.",
+    "description": "A light, compact 710 W hammer drill for concrete, timber, and steel. A change lever switches between drilling and hammer drilling, the in-line housing keeps it balanced in the hand, and the keyed chuck holds bits securely under load. With 16 mm capacity in concrete, it is an everyday drill that earns its place in every kit.",
+    "images": [
+      { "src": "/images/products/product-makita-hammer-drill-hp1630-1200x1200.webp", "alt": "Makita HP1630 hammer drill", "width": 1200, "height": 1200 }
+    ],
+    "keySpecs": [
+      { "label": "Power", "value": "710", "unit": "W" },
+      { "label": "Max drill (concrete)", "value": "16", "unit": "mm" },
+      { "label": "Speed", "value": "0–3,200", "unit": "RPM" }
+    ],
+    "specGroups": [
+      {
+        "title": "Performance",
+        "specs": [
+          { "label": "Rated input", "value": "710", "unit": "W" },
+          { "label": "No-load speed", "value": "0–3,200", "unit": "RPM" },
+          { "label": "Impact rate", "value": "0–48,000", "unit": "ipm" },
+          { "label": "Chuck", "value": "Keyed" }
+        ]
+      },
+      {
+        "title": "Capacity & Handling",
+        "specs": [
+          { "label": "Drilling (concrete)", "value": "16", "unit": "mm" },
+          { "label": "Drilling (steel)", "value": "13", "unit": "mm" },
+          { "label": "Drilling (wood)", "value": "30", "unit": "mm" },
+          { "label": "Weight", "value": "2.1", "unit": "kg" },
+          { "label": "Cable length", "value": "2.0", "unit": "m" }
+        ]
+      }
+    ],
+    "features": [
+      "710 W motor for concrete, timber, and steel",
+      "Drill / hammer-drill change lever",
+      "In-line housing with soft-grip handle",
+      "Aluminium gear housing for long tool life"
+    ],
+    "tags": ["corded", "hammer-drill", "drilling", "concrete"],
+    "sku": "MAK-HP-1630"
   },
   {
     "id": "makita-ga9020",
