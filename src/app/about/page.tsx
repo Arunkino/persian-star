@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 const stats: Stat[] = [
   { value: "10+", label: "Brands Supplied" },
-  { value: "500+", label: "Catalogue SKUs" },
+  { value: "500+", label: "Products Held in Stock" },
   { value: "7", label: "Tool Categories" },
   { value: "UAE", label: "Coverage" },
 ];

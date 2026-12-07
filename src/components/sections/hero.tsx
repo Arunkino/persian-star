@@ -14,7 +14,7 @@ import { easeMachined } from "@/lib/motion";
 
 const stats: Stat[] = [
   { value: "10+", label: "Trusted Brands" },
-  { value: "500+", label: "Catalogue SKUs" },
+  { value: "500+", label: "Products Held in Stock" },
   { value: "UAE", label: "Nationwide Supply" },
 ];
 
