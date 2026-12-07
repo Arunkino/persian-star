@@ -243,42 +243,42 @@
     "sku": "DEW-DCS-570"
   },
   {
-    "id": "vipex-cws-24",
-    "slug": "vipex-combination-wrench-set-24",
-    "name": "VIPEX 24-Piece Combination Wrench Set",
+    "id": "vipex-v5mt",
+    "slug": "vipex-measuring-tape-v5mt",
+    "name": "VIPEX V5MT 5 m Measuring Tape",
     "brandId": "vipex",
     "categoryId": "hand-tools",
-    "shortDescription": "Chrome-vanadium combination wrenches, 6–32 mm, in a roll-up organiser.",
-    "description": "A complete metric set forged from chrome-vanadium steel and mirror-polished. Each wrench pairs an open end with a 12-point ring offset at 15° for knuckle clearance. Supplied in a roll-up organiser that lays flat in the box.",
+    "shortDescription": "5 m / 16 ft measuring tape with a 19 mm blade, in a compact metal-finish case with wrist strap.",
+    "description": "VIPEX's everyday site tape: a 5 m (16 ft) blade, 19 mm wide, in a compact brushed metal-finish case that sits comfortably in the hand. A wrist strap keeps it secure when working at height, and the end hook grips edges for one-person measuring.",
     "images": [
-      { "src": "/images/products/product-vipex-combination-wrench-set-24-1200x1200.webp", "alt": "VIPEX 24-piece combination wrench set", "width": 1200, "height": 1200 },
-      { "src": "/images/products/product-vipex-combination-wrench-set-24-alt-1200x1200.webp", "alt": "VIPEX wrench set in organiser", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-vipex-measuring-tape-v5mt-v2-1200x1200.webp", "alt": "VIPEX V5MT 5 m measuring tape", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
-      { "label": "Pieces", "value": "24" },
-      { "label": "Range", "value": "6–32", "unit": "mm" },
-      { "label": "Material", "value": "Cr-V" }
+      { "label": "Length", "value": "5", "unit": "m" },
+      { "label": "Blade width", "value": "19", "unit": "mm" },
+      { "label": "Model", "value": "V5MT" }
     ],
     "specGroups": [
       {
         "title": "Specification",
         "specs": [
-          { "label": "Pieces", "value": "24" },
-          { "label": "Size range", "value": "6–32", "unit": "mm" },
-          { "label": "Material", "value": "Chrome-vanadium steel" },
-          { "label": "Ring offset", "value": "15", "unit": "°" },
-          { "label": "Finish", "value": "Mirror polished" }
+          { "label": "Length", "value": "5", "unit": "m" },
+          { "label": "Length (imperial)", "value": "16", "unit": "ft" },
+          { "label": "Blade width", "value": "19", "unit": "mm" },
+          { "label": "Case", "value": "Brushed metal finish" },
+          { "label": "Carry", "value": "Wrist strap" },
+          { "label": "Model", "value": "V5MT" }
         ]
       }
     ],
     "features": [
-      "Forged chrome-vanadium steel",
-      "12-point ring end, 15° offset",
-      "Roll-up organiser included",
-      "Laser-etched sizing"
+      "5 m / 16 ft blade length",
+      "19 mm wide blade",
+      "Compact brushed metal-finish case",
+      "Wrist strap for secure carry"
     ],
-    "tags": ["metric", "wrench", "set", "cr-v"],
-    "sku": "VPX-CWS-24",
+    "tags": ["measuring", "tape", "5m"],
+    "sku": "V5MT",
     "featured": true
   },
   {
