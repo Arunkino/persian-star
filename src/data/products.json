@@ -512,7 +512,7 @@
     "shortDescription": "25-pack of 115 mm ultra-thin metal cutting discs, 1.0 mm kerf.",
     "description": "Ultra-thin 1.0 mm discs that cut fast with minimal burr and material loss. Reinforced with two fibreglass layers for safe use up to 13,300 RPM on 115 mm grinders.",
     "images": [
-      { "src": "/images/products/product-matrix-cutting-disc-set-115-1200x1200.webp", "alt": "Matrix 115 mm cutting disc set", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-matrix-cutting-disc-set-115-v2-1200x1200.webp", "alt": "Matrix 115 mm cutting disc set", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Diameter", "value": "115", "unit": "mm" },
