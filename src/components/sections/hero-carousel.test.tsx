@@ -96,13 +96,14 @@ test("ignores picks until the running transition finishes", () => {
   expect(activeSlide()).toEqual(["1 of 2: VIPEX"]);
 });
 
-test("the pause button stops autoplay until play is pressed", () => {
+test("advances every 3 seconds, with only dot controls", () => {
   renderCarousel();
-  fireEvent.click(screen.getByRole("button", { name: "Pause slideshow" }));
-  tick(INTERVAL_MS * 3);
-  expect(activeSlide()).toEqual(["1 of 2: VIPEX"]);
-  fireEvent.click(screen.getByRole("button", { name: "Play slideshow" }));
-  tick(INTERVAL_MS);
+  expect(INTERVAL_MS).toBe(3000);
+  expect(screen.getAllByRole("button").map((b) => b.getAttribute("aria-label"))).toEqual([
+    "Show VIPEX",
+    "Show ViSafe",
+  ]);
+  tick(3000);
   expect(activeSlide()).toEqual(["2 of 2: ViSafe"]);
 });
 
@@ -111,7 +112,6 @@ test("does not autoplay for reduced-motion users", () => {
   renderCarousel();
   tick(INTERVAL_MS * 3);
   expect(activeSlide()).toEqual(["1 of 2: VIPEX"]);
-  expect(screen.queryByRole("button", { name: /slideshow/ })).toBeNull();
   // Dots still work, with no transition lock.
   fireEvent.click(dot("ViSafe"));
   fireEvent.click(dot("VIPEX"));

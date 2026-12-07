@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Image from "next/image";
 import { motion, type MotionValue } from "motion/react";
-import { Pause, Play } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { easeMachined } from "@/lib/motion";
 
@@ -14,7 +13,7 @@ export interface HeroSlide {
   alt: string;
 }
 
-export const INTERVAL_MS = 5000;
+export const INTERVAL_MS = 3000;
 const SLIDE_S = 1.1;
 
 const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
@@ -34,8 +33,7 @@ const usePrefersReducedMotion = () =>
 /**
  * Auto-advancing brand carousel for the hero frame. Slides always travel
  * forward (enter from the right, exit left). Autoplay pauses while the
- * carousel is hovered or holds focus, stops with the pause button, and is off
- * for reduced-motion users. All slides stay mounted so every image is loaded
+ * carousel is hovered or holds focus, and is off for reduced-motion users. All slides stay mounted so every image is loaded
  * before its first transition.
  */
 export function HeroCarousel({
@@ -52,7 +50,6 @@ export function HeroCarousel({
   const [prev, setPrev] = useState<number | null>(null);
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
-  const [stopped, setStopped] = useState(false);
   const reduceMotion = usePrefersReducedMotion();
   // Picks are ignored until the running slide finishes, so it never jumps.
   const busy = useRef(false);
@@ -62,7 +59,7 @@ export function HeroCarousel({
   };
 
   const multiple = slides.length > 1;
-  const autoplay = multiple && !reduceMotion && !stopped && !hovered && !focused;
+  const autoplay = multiple && !reduceMotion && !hovered && !focused;
 
   // Re-armed on every change, so a manual pick gets a full interval too.
   useEffect(() => {
@@ -142,20 +139,6 @@ export function HeroCarousel({
 
       {multiple && (
         <div className="absolute inset-x-0 bottom-5 z-10 flex items-center justify-center gap-2">
-          {!reduceMotion && (
-            <button
-              type="button"
-              onClick={() => setStopped((s) => !s)}
-              aria-label={stopped ? "Play slideshow" : "Pause slideshow"}
-              className="mr-1 flex size-6 items-center justify-center rounded-full text-white/55 transition-colors hover:text-white"
-            >
-              {stopped ? (
-                <Play className="size-3.5 fill-current" aria-hidden />
-              ) : (
-                <Pause className="size-3.5 fill-current" aria-hidden />
-              )}
-            </button>
-          )}
           {slides.map((slide, i) => (
             <button
               key={slide.src}
