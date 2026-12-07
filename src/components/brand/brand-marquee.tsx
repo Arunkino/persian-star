@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
 import { BrandWordmark } from "@/components/brand/brand-wordmark";
+import { BrandLogo } from "@/components/brand/brand-logo";
 import type { Brand } from "@/types";
 
 /**
@@ -26,15 +27,17 @@ export function BrandMarquee({
       )}
     >
       <ul
-        className="animate-marquee flex w-max items-center gap-x-14 sm:gap-x-20"
+        className="animate-marquee flex w-max items-center gap-x-8 sm:gap-x-12"
         style={{ ["--marquee-duration" as string]: duration }}
       >
         {row.map((brand, i) => (
           <li key={`${brand.id}-${i}`} aria-hidden={i >= brands.length}>
-            <BrandWordmark
-              brand={brand}
-              className={brand.isOwnBrand ? "text-2xl sm:text-3xl" : "text-xl sm:text-2xl"}
-            />
+            {brand.isOwnBrand ? (
+              <BrandWordmark brand={brand} className="px-4 text-2xl sm:text-3xl" />
+            ) : (
+              // Logo canvases carry their own side padding, hence the tighter gap.
+              <BrandLogo brand={brand} className="h-12 w-auto sm:h-14" sizes="168px" />
+            )}
           </li>
         ))}
       </ul>

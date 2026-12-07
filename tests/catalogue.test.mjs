@@ -61,7 +61,7 @@ test("every product image exists at its declared size", async () => {
 
 test("every category and brand image exists at its declared size", async () => {
   for (const c of categories) await assertImage(c.image, c.id);
-  for (const b of brands.filter((b) => b.isOwnBrand)) await assertImage(b.logo, b.id);
+  for (const b of brands) await assertImage(b.logo, b.id);
 });
 
 test("every hero carousel slide exists at its size", async () => {
