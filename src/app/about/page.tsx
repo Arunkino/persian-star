@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 const stats: Stat[] = [
   { value: "10+", label: "Brands Supplied" },
-  { value: "500+", label: "Catalogue SKUs" },
+  { value: "500+", label: "Products Held in Stock" },
   { value: "7", label: "Tool Categories" },
   { value: "UAE", label: "Coverage" },
 ];
@@ -60,12 +60,11 @@ export default function AboutPage() {
           <div className="overflow-hidden rounded-xl border border-border">
             <ImageMedia
               image={{
-                src: "/images/hero/hero-vipex-1200x1500.webp",
-                alt: "Persian Star tools",
-                width: 1200,
-                height: 1500,
+                src: "/images/brands/brand-vipex-1254x1254.webp",
+                alt: "VIPEX — Built to Perform. Made to Last.",
+                width: 1254,
+                height: 1254,
               }}
-              ratio="4 / 3"
               sizes="(min-width: 1024px) 45vw, 90vw"
             />
           </div>

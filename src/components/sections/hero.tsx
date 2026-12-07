@@ -2,20 +2,33 @@
 
 import { useRef } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { EnquiryButtons } from "@/components/enquiry/enquiry-buttons";
 import { StatBlock, type Stat } from "@/components/common/stat-block";
 import { SparkFrame } from "@/components/sections/spark-frame";
+import { HeroCarousel, type HeroSlide } from "@/components/sections/hero-carousel";
 import { routes } from "@/lib/routes";
 import { easeMachined } from "@/lib/motion";
 
 const stats: Stat[] = [
   { value: "10+", label: "Trusted Brands" },
-  { value: "500+", label: "Catalogue SKUs" },
+  { value: "500+", label: "Products Held in Stock" },
   { value: "UAE", label: "Nationwide Supply" },
+];
+
+const heroSlides: HeroSlide[] = [
+  {
+    name: "VIPEX",
+    src: "/images/hero/hero-slide-vipex-1200x1500.webp",
+    alt: "VIPEX — Built to Perform. Made to Last.",
+  },
+  {
+    name: "ViSafe",
+    src: "/images/hero/hero-slide-visafe-1200x1500.webp",
+    alt: "ViSafe — Safety. Quality. Trust.",
+  },
 ];
 
 export function Hero() {
@@ -122,16 +135,11 @@ export function Hero() {
           {/* Plasma-cutter effect tracing the frame */}
           <SparkFrame className="-inset-12 z-10" inset={48} radius={12} />
           <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-graphite">
-            <motion.div style={{ y: imageY }} className="absolute inset-0">
-              <Image
-                src="/images/hero/hero-vipex-1200x1500.webp"
-                alt="VIPEX professional power tool"
-                fill
-                priority
-                sizes="(min-width: 1024px) 45vw, 90vw"
-                className="object-cover"
-              />
-            </motion.div>
+            <HeroCarousel
+              slides={heroSlides}
+              parallaxY={imageY}
+              sizes="(min-width: 1024px) 45vw, 90vw"
+            />
             {/* Accent corner bracket */}
             <div className="pointer-events-none absolute left-4 top-4 size-10 border-l-2 border-t-2 border-vipex" />
             <div className="pointer-events-none absolute bottom-4 right-4 size-10 border-b-2 border-r-2 border-vipex" />

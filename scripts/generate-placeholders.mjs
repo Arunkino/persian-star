@@ -4,9 +4,10 @@
  * VIPEX-red corner brackets, and a centered label so each placeholder is
  * self-describing and trivial to replace with the real shot later.
  *
- *   node scripts/generate-placeholders.mjs
+ *   node scripts/generate-placeholders.mjs           # only fills in missing files
+ *   node scripts/generate-placeholders.mjs --force   # regenerates every file, real photos included
  */
-import { readFile, mkdir, writeFile } from "node:fs/promises";
+import { access, readFile, mkdir, writeFile } from "node:fs/promises";
 import { dirname, join, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
@@ -31,8 +32,7 @@ const push = (img, label) =>
 for (const c of categories) push(c.image, c.name);
 for (const p of products) p.images.forEach((img) => push(img, p.name));
 
-// Non-data assets
-assets.push({ src: "/images/hero/hero-vipex-1200x1500.webp", width: 1200, height: 1500, label: "VIPEX" });
+// Non-data assets (the hero uses real brand artwork, so it has no placeholder)
 assets.push({ src: "/images/og/og-default-1200x630.webp", width: 1200, height: 630, label: "PERSIAN STAR · Building Hardware & Tools" });
 assets.push({ src: "/images/contact/map-location-1200x800.webp", width: 1200, height: 800, label: "Map · Dubai, UAE" });
 
@@ -68,19 +68,32 @@ function svg({ width, height, label, src }) {
 </svg>`;
 }
 
+// Real photography now lives alongside placeholders: never overwrite an
+// existing file unless explicitly asked to with --force.
+const force = process.argv.includes("--force");
+const exists = (p) => access(p).then(() => true, () => false);
+
+const README = `Real photos and generated placeholders live side by side here.
+Filenames encode each image's dimensions (…-1200x1200.webp).
+
+Replacing an image: save it under a NEW filename (add -v2, -v3, … before the
+size, e.g. product-foo-v2-1200x1200.webp), update its src (src/data/*.json, or
+src/components/sections/hero.tsx for hero slides), and delete the old file.
+Do not overwrite a file in place: Next.js caches optimised images by URL
+(4 hours by default in Next 16), so a file replaced under the same name keeps
+showing the old picture until that cache expires.
+`;
+
 let count = 0;
 for (const asset of assets) {
   const out = join(pub, asset.src);
+  if (!force && (await exists(out))) continue;
   await mkdir(dirname(out), { recursive: true });
   const buffer = Buffer.from(svg(asset));
   await sharp(buffer).webp({ quality: 82 }).toFile(out);
   count++;
 }
 
-// A simple monogram favicon-ish asset kept for reference
-await writeFile(
-  join(pub, "images/README.txt"),
-  "Placeholder images. Filenames encode final intended dimensions — replace in place.\n",
-);
+await writeFile(join(pub, "images/README.txt"), README);
 
 console.log(`Generated ${count} placeholder images.`);

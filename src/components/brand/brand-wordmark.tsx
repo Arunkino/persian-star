@@ -2,10 +2,8 @@ import { cn } from "@/lib/utils";
 import type { Brand } from "@/types";
 
 /**
- * Text wordmark placeholder for a brand. Swap for the real logo image later
- * by rendering <ImageMedia image={brand.logo} /> instead. VIPEX (own brand)
- * always gets the red accent + heavier weight so it never gets lost among
- * the partner names.
+ * Text wordmark for a brand, used for our own brands (VIPEX, ViSafe) in the
+ * red accent so they stand out next to partner logos (see BrandLogo).
  */
 export function BrandWordmark({
   brand,

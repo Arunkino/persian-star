@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/common/page-header";
+import { ImageMedia } from "@/components/common/image-media";
 import { Reveal } from "@/components/common/reveal";
 import { SectionHeader } from "@/components/common/section-header";
 import { ProductGrid } from "@/components/product/product-grid";
 import { BrandWordmark } from "@/components/brand/brand-wordmark";
+import { BrandLogo } from "@/components/brand/brand-logo";
 import { Button } from "@/components/ui/button";
 import {
   getBrands,
@@ -48,7 +50,7 @@ export default function BrandsPage() {
               }
             >
               <div className="container-shell py-16 md:py-24">
-                <Reveal className="flex flex-col justify-between gap-6 border-b border-white/10 pb-10 sm:flex-row sm:items-end">
+                <Reveal className="flex flex-col justify-between gap-10 border-b border-white/10 pb-10 sm:flex-row sm:items-center">
                   <div>
                     <span className="font-mono text-xs uppercase tracking-[0.2em] text-white/50">
                       Our own brand
@@ -61,6 +63,11 @@ export default function BrandsPage() {
                       {brand.description}
                     </p>
                   </div>
+                  <ImageMedia
+                    image={brand.logo}
+                    className="w-full max-w-[15rem] shrink-0 rounded-xl border border-white/10 md:max-w-[18rem]"
+                    sizes="(min-width: 640px) 18rem, 90vw"
+                  />
                 </Reveal>
 
                 {brandProducts.length > 0 && (
@@ -86,9 +93,13 @@ export default function BrandsPage() {
           {partners.map((brand) => (
             <div
               key={brand.id}
-              className="flex flex-col items-start justify-between gap-8 rounded-lg border border-border bg-card p-6 transition-colors hover:border-foreground/25"
+              className="flex flex-col items-center justify-between gap-6 rounded-lg border border-border bg-card p-6 transition-colors hover:border-foreground/25"
             >
-              <BrandWordmark brand={brand} className="text-2xl" />
+              <BrandLogo
+                brand={brand}
+                className="max-w-[14rem]"
+                sizes="(min-width: 1024px) 224px, (min-width: 640px) 30vw, 45vw"
+              />
               <span className="font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground">
                 {countFor(brand.id)}{" "}
                 {countFor(brand.id) === 1 ? "product" : "products"}

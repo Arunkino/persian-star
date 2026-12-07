@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SectionHeader } from "@/components/common/section-header";
 import { Reveal } from "@/components/common/reveal";
 import { BrandWordmark } from "@/components/brand/brand-wordmark";
+import { BrandLogo } from "@/components/brand/brand-logo";
 import { getBrands } from "@/lib/data";
 import { routes } from "@/lib/routes";
 
@@ -44,14 +45,18 @@ export function BrandShowcase() {
           ))}
         </div>
 
-        {/* Partner grid — 9 names tile cleanly at 3 columns */}
+        {/* Partner grid — 9 logos tile cleanly at 3 columns */}
         <div className="grid grid-cols-3 gap-px overflow-hidden rounded-lg rounded-t-none border border-border bg-border">
           {partners.map((brand) => (
             <div
               key={brand.id}
-              className="flex aspect-[5/2] items-center justify-center bg-background p-4 text-foreground transition-colors hover:bg-secondary/60 sm:p-6"
+              className="flex aspect-[5/2] items-center justify-center bg-background p-2 transition-colors hover:bg-secondary/60 sm:p-6"
             >
-              <BrandWordmark brand={brand} className="text-xl sm:text-2xl" />
+              <BrandLogo
+                brand={brand}
+                className="max-w-[19rem]"
+                sizes="(min-width: 1024px) 304px, 30vw"
+              />
             </div>
           ))}
         </div>

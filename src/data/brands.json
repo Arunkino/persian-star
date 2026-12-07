@@ -3,7 +3,7 @@
     "id": "vipex",
     "slug": "vipex",
     "name": "VIPEX",
-    "logo": { "src": "/images/brands/brand-vipex-1600x1271.webp", "alt": "VIPEX", "width": 1600, "height": 1271 },
+    "logo": { "src": "/images/brands/brand-vipex-1254x1254.webp", "alt": "VIPEX — Built to Perform. Made to Last.", "width": 1254, "height": 1254 },
     "isOwnBrand": true,
     "description": "Our own line of professional-grade tools — engineered to the standards of the trade, without the premium markup. VIPEX is built to work, shift after shift.",
     "order": 0
@@ -21,7 +21,7 @@
     "id": "makita",
     "slug": "makita",
     "name": "Makita",
-    "logo": { "src": "/images/brands/brand-makita-600x200.webp", "alt": "Makita", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-makita-1200x400.webp", "alt": "Makita logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 2
   },
@@ -29,7 +29,7 @@
     "id": "bosch",
     "slug": "bosch",
     "name": "Bosch",
-    "logo": { "src": "/images/brands/brand-bosch-600x200.webp", "alt": "Bosch", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-bosch-1200x400.webp", "alt": "Bosch logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 3
   },
@@ -37,7 +37,7 @@
     "id": "dewalt",
     "slug": "dewalt",
     "name": "DeWalt",
-    "logo": { "src": "/images/brands/brand-dewalt-600x200.webp", "alt": "DeWalt", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-dewalt-1200x400.webp", "alt": "DeWalt logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 4
   },
@@ -45,7 +45,7 @@
     "id": "stanley",
     "slug": "stanley",
     "name": "Stanley",
-    "logo": { "src": "/images/brands/brand-stanley-600x200.webp", "alt": "Stanley", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-stanley-1200x400.webp", "alt": "Stanley logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 5
   },
@@ -53,7 +53,7 @@
     "id": "knipex",
     "slug": "knipex",
     "name": "Knipex",
-    "logo": { "src": "/images/brands/brand-knipex-600x200.webp", "alt": "Knipex", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-knipex-1200x400.webp", "alt": "Knipex logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 6
   },
@@ -61,7 +61,7 @@
     "id": "fluke",
     "slug": "fluke",
     "name": "Fluke",
-    "logo": { "src": "/images/brands/brand-fluke-600x200.webp", "alt": "Fluke", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-fluke-1200x400.webp", "alt": "Fluke logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 7
   },
@@ -69,7 +69,7 @@
     "id": "esab",
     "slug": "esab",
     "name": "ESAB",
-    "logo": { "src": "/images/brands/brand-esab-600x200.webp", "alt": "ESAB", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-esab-1200x400.webp", "alt": "ESAB logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 8
   },
@@ -77,7 +77,7 @@
     "id": "matrix",
     "slug": "matrix",
     "name": "Matrix",
-    "logo": { "src": "/images/brands/brand-matrix-600x200.webp", "alt": "Matrix", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-matrix-1200x400.webp", "alt": "Matrix logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 9
   },
@@ -85,7 +85,7 @@
     "id": "mystar",
     "slug": "mystar",
     "name": "Mystar",
-    "logo": { "src": "/images/brands/brand-mystar-600x200.webp", "alt": "Mystar", "width": 600, "height": 200 },
+    "logo": { "src": "/images/brands/brand-mystar-1200x400.webp", "alt": "Mystar logo", "width": 1200, "height": 400 },
     "isOwnBrand": false,
     "order": 10
   }
