@@ -392,42 +392,6 @@
     "sku": "ESB-EMP-215"
   },
   {
-    "id": "vipex-cut45",
-    "slug": "vipex-plasma-cutter-cut45",
-    "name": "VIPEX CUT45 Plasma Cutter",
-    "brandId": "vipex",
-    "categoryId": "welding-cutting",
-    "shortDescription": "45 A inverter plasma cutter with 12 mm clean cut and pilot-arc torch.",
-    "description": "A compact 45 A inverter that cleanly severs 12 mm steel and pierces without touching the work, thanks to a pilot-arc torch that also handles painted and rusty stock. Built-in air regulation keeps the arc stable across the plate.",
-    "images": [
-      { "src": "/images/products/product-vipex-plasma-cutter-cut45-1200x1200.webp", "alt": "VIPEX CUT45 plasma cutter", "width": 1200, "height": 1200 }
-    ],
-    "keySpecs": [
-      { "label": "Output", "value": "45", "unit": "A" },
-      { "label": "Clean cut", "value": "12", "unit": "mm" },
-      { "label": "Torch", "value": "Pilot-arc" }
-    ],
-    "specGroups": [
-      {
-        "title": "Performance",
-        "specs": [
-          { "label": "Output current", "value": "45", "unit": "A" },
-          { "label": "Clean cut thickness", "value": "12", "unit": "mm" },
-          { "label": "Severance cut", "value": "16", "unit": "mm" },
-          { "label": "Duty cycle (45 A)", "value": "60", "unit": "%" }
-        ]
-      }
-    ],
-    "features": [
-      "Pilot-arc cuts painted and rusty stock",
-      "Non-touch piercing",
-      "Integrated air regulation",
-      "Lightweight inverter design"
-    ],
-    "tags": ["plasma", "cutting", "inverter"],
-    "sku": "VPX-CUT-45"
-  },
-  {
     "id": "fluke-117",
     "slug": "fluke-117-multimeter",
     "name": "Fluke 117 Digital Multimeter",
@@ -463,42 +427,6 @@
     "tags": ["multimeter", "electrical", "true-rms"],
     "sku": "FLK-117",
     "featured": true
-  },
-  {
-    "id": "vipex-ll360",
-    "slug": "vipex-laser-level-ll360",
-    "name": "VIPEX LL360 Green Laser Level",
-    "brandId": "vipex",
-    "categoryId": "measuring-testing",
-    "shortDescription": "Self-levelling 360° green cross-line laser with 30 m range.",
-    "description": "A green-beam cross-line laser that projects a full 360° horizontal plane plus a vertical line, self-levelling within 4°. Green diodes read up to four times brighter than red indoors, and the pendant locks for transport.",
-    "images": [
-      { "src": "/images/products/product-vipex-laser-level-ll360-1200x1200.webp", "alt": "VIPEX LL360 laser level", "width": 1200, "height": 1200 }
-    ],
-    "keySpecs": [
-      { "label": "Range", "value": "30", "unit": "m" },
-      { "label": "Accuracy", "value": "±0.2", "unit": "mm/m" },
-      { "label": "Beam", "value": "Green" }
-    ],
-    "specGroups": [
-      {
-        "title": "Specification",
-        "specs": [
-          { "label": "Working range", "value": "30", "unit": "m" },
-          { "label": "Accuracy", "value": "±0.2", "unit": "mm/m" },
-          { "label": "Self-levelling range", "value": "±4", "unit": "°" },
-          { "label": "Beam colour", "value": "Green" }
-        ]
-      }
-    ],
-    "features": [
-      "360° horizontal + vertical lines",
-      "Bright green diodes",
-      "Self-levelling with lock",
-      "Tripod thread on base"
-    ],
-    "tags": ["laser", "level", "green"],
-    "sku": "VPX-LL-360"
   },
   {
     "id": "visafe-helmet-pro",
