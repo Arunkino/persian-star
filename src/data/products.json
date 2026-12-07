@@ -136,7 +136,7 @@
     "shortDescription": "2200 W 230 mm angle grinder with labyrinth construction for dust resistance.",
     "description": "Makita's 230 mm grinder pairs a 2200 W motor with labyrinth construction that seals the motor and bearings against dust. A large paddle switch and side handle give confident two-handed control for heavy cutting and grinding.",
     "images": [
-      { "src": "/images/products/product-makita-angle-grinder-ga9020-1200x1200.webp", "alt": "Makita GA9020 angle grinder", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-makita-angle-grinder-ga9020-v2-1200x1200.webp", "alt": "Makita GA9020 angle grinder", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Power", "value": "2200", "unit": "W" },
@@ -171,7 +171,7 @@
     "shortDescription": "18 V brushless impact driver with dual ¼\" hex and ½\" square drive.",
     "description": "The GDX combines a ¼\" hex bit holder and a ½\" square drive in one head, so it drives screws and runs sockets without an adaptor. A brushless motor delivers up to 200 Nm for fasteners the size of the job.",
     "images": [
-      { "src": "/images/products/product-bosch-impact-driver-gdx18v-1200x1200.webp", "alt": "Bosch GDX 18V impact driver", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-bosch-impact-driver-gdx18v-v2-1200x1200.webp", "alt": "Bosch GDX 18V impact driver", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Voltage", "value": "18", "unit": "V" },
@@ -184,7 +184,8 @@
         "specs": [
           { "label": "Voltage", "value": "18", "unit": "V" },
           { "label": "Max torque", "value": "200", "unit": "Nm" },
-          { "label": "Impact rate", "value": "3400", "unit": "bpm" },
+          { "label": "No-load speed", "value": "0–3,400", "unit": "RPM" },
+          { "label": "Impact rate", "value": "0–4,200", "unit": "bpm" },
           { "label": "Motor", "value": "Brushless" }
         ]
       }
@@ -207,12 +208,12 @@
     "shortDescription": "18 V brushless 184 mm circular saw with 65 mm cut depth.",
     "description": "A cordless 184 mm saw that cuts to 65 mm at 90°, with a brushless motor for corded-like performance. An electric brake stops the blade fast, and the cast shoe keeps cuts true.",
     "images": [
-      { "src": "/images/products/product-dewalt-circular-saw-dcs570-1200x1200.webp", "alt": "DeWalt DCS570 circular saw", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-dewalt-circular-saw-dcs570-v2-1200x1200.webp", "alt": "DeWalt DCS570 circular saw", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Blade", "value": "184", "unit": "mm" },
       { "label": "Cut depth (90°)", "value": "65", "unit": "mm" },
-      { "label": "Speed", "value": "5200", "unit": "RPM" }
+      { "label": "Speed", "value": "5500", "unit": "RPM" }
     ],
     "specGroups": [
       {
@@ -220,8 +221,8 @@
         "specs": [
           { "label": "Blade diameter", "value": "184", "unit": "mm" },
           { "label": "Cut depth 90°", "value": "65", "unit": "mm" },
-          { "label": "Cut depth 45°", "value": "49", "unit": "mm" },
-          { "label": "No-load speed", "value": "5200", "unit": "RPM" }
+          { "label": "Bevel capacity", "value": "57", "unit": "°" },
+          { "label": "No-load speed", "value": "5500", "unit": "RPM" }
         ]
       }
     ],
@@ -281,7 +282,7 @@
     "shortDescription": "250 mm push-button adjustable pliers with self-locking jaws.",
     "description": "The Cobra's push-button adjustment sets the jaw to the work in one motion, and the self-locking teeth grip without slipping. A slim head reaches into tight assemblies, and the box joint resists spreading under load.",
     "images": [
-      { "src": "/images/products/product-knipex-cobra-water-pump-pliers-1200x1200.webp", "alt": "Knipex Cobra water pump pliers", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-knipex-cobra-water-pump-pliers-v2-1200x1200.webp", "alt": "Knipex Cobra water pump pliers", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Length", "value": "250", "unit": "mm" },
@@ -313,30 +314,35 @@
     "name": "Stanley FatMax Claw Hammer",
     "brandId": "stanley",
     "categoryId": "hand-tools",
-    "shortDescription": "20 oz anti-vibration claw hammer with one-piece forged steel body.",
-    "description": "A one-piece forged hammer that puts the head, handle, and claw in a single piece of steel for durability, with an anti-vibration grip that cuts shock to the hand. The rim-tempered face resists chipping.",
+    "shortDescription": "20 oz AntiVibe curve-claw hammer with one-piece forged steel body.",
+    "description": "A one-piece forged hammer that puts the head, handle, and claw in a single piece of steel for durability, with AntiVibe technology and a soft grip that cut shock to the hand. The patented over-sized strike face gives a 25% larger sweet spot.",
     "images": [
-      { "src": "/images/products/product-stanley-fatmax-claw-hammer-1200x1200.webp", "alt": "Stanley FatMax claw hammer", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-stanley-fatmax-claw-hammer-v2-1200x1200.webp", "alt": "Stanley FatMax claw hammer", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Weight", "value": "20", "unit": "oz" },
       { "label": "Body", "value": "One-piece" },
-      { "label": "Face", "value": "Rim-tempered" }
+      { "label": "Claw", "value": "Curve" }
     ],
     "specGroups": [
       {
         "title": "Specification",
         "specs": [
           { "label": "Head weight", "value": "20", "unit": "oz" },
+          { "label": "Head weight (metric)", "value": "567", "unit": "g" },
           { "label": "Construction", "value": "One-piece forged steel" },
-          { "label": "Grip", "value": "Anti-vibration" }
+          { "label": "Claw", "value": "Curve" },
+          { "label": "Face", "value": "Smooth, over-sized" },
+          { "label": "Grip", "value": "AntiVibe" },
+          { "label": "Model", "value": "FMHT1-51277" }
         ]
       }
     ],
     "features": [
       "One-piece forged construction",
-      "Anti-vibration grip",
-      "Rim-tempered face"
+      "AntiVibe technology reduces shock",
+      "Over-sized strike face, 25% larger sweet spot",
+      "Precision-balanced head"
     ],
     "tags": ["hammer", "striking"],
     "sku": "STN-FM-20"
@@ -350,7 +356,7 @@
     "shortDescription": "Multi-process MIG/TIG/MMA inverter, 5–240 A, with sMIG adaptive control.",
     "description": "A portable multi-process inverter that switches between MIG, flux-cored, TIG, and stick. sMIG adaptive control learns the operator's hand and smooths the arc, and a full-colour TFT guides setup. Runs on 120 V or 230 V.",
     "images": [
-      { "src": "/images/products/product-esab-rebel-mig-215-1200x1200.webp", "alt": "ESAB Rebel EMP 215ic welder", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-esab-rebel-mig-215-v2-1200x1200.webp", "alt": "ESAB Rebel EMP 215ic welder", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Output", "value": "5–240", "unit": "A" },
@@ -422,7 +428,7 @@
     "shortDescription": "True-RMS electrician's multimeter with non-contact voltage detection.",
     "description": "A True-RMS meter tuned for electricians, with built-in non-contact voltage detection and a LoZ input that rejects ghost voltages. AutoV/LoZ, a bright display, and a compact body make it a daily-carry meter.",
     "images": [
-      { "src": "/images/products/product-fluke-117-multimeter-1200x1200.webp", "alt": "Fluke 117 digital multimeter", "width": 1200, "height": 1200 }
+      { "src": "/images/products/product-fluke-117-multimeter-v2-1200x1200.webp", "alt": "Fluke 117 digital multimeter", "width": 1200, "height": 1200 }
     ],
     "keySpecs": [
       { "label": "Reading", "value": "True-RMS" },
