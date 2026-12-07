@@ -91,13 +91,13 @@ test("VIPEX carries no power tools", () => {
   assert.deepEqual(vipexPower.map((p) => p.id), []);
 });
 
-test("homepage has four featured products, including an own-brand one", () => {
+test("homepage has four featured products, including a VIPEX one", () => {
   const featured = products.filter((p) => p.featured);
   assert.ok(featured.length >= 4, `only ${featured.length} featured products`);
-  // The VIPEX spotlight section needs a featured own-brand product to show.
+  // The VIPEX spotlight section shows the first featured VIPEX product.
   assert.ok(
-    featured.slice(0, 4).some((p) => brandById.get(p.brandId)?.isOwnBrand),
-    "no own-brand product among the first four featured",
+    featured.slice(0, 4).some((p) => p.brandId === "vipex"),
+    "no VIPEX product among the first four featured",
   );
 });
 

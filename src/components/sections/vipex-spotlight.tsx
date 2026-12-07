@@ -9,10 +9,12 @@ import { getFeaturedProducts, getProducts } from "@/lib/data";
 import { routes } from "@/lib/routes";
 
 export function VipexSpotlight() {
-  // Prefer a featured VIPEX product; fall back to any VIPEX product.
+  // Prefer a featured VIPEX product; fall back to any VIPEX product. (isVipex
+  // is true for every own brand, ViSafe included, so match the brand id.)
+  const isVipexBrand = (p: { brand: { id: string } }) => p.brand.id === "vipex";
   const hero =
-    getFeaturedProducts(20).find((p) => p.isVipex) ??
-    getProducts().find((p) => p.isVipex);
+    getFeaturedProducts(20).find(isVipexBrand) ??
+    getProducts().find(isVipexBrand);
 
   if (!hero) return null;
 
